@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <Folder Include="Helpers\" />
+    <Folder Include="Scripts\" />
     <Folder Include="Tests\" />
   </ItemGroup>
 
