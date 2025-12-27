@@ -1,0 +1,6 @@
+services:
+  cinemareservation.api:
+    image: ${DOCKER_REGISTRY-}cinemareservationapi
+    build:
+      context: .
+      dockerfile: src/CinemaReservation.API/Dockerfile
