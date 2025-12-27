@@ -1,0 +1,6 @@
+@CinemaReservation_HostAddress = http://localhost:5198
+
+GET {{CinemaReservation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
