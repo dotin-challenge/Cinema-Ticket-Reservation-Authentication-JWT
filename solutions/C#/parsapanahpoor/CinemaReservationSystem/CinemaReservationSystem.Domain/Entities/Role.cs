@@ -1,0 +1,12 @@
+using CinemaReservationSystem.Domain.Common;
+
+namespace CinemaReservationSystem.Domain.Entities;
+
+public class Role : BaseEntity
+{
+    public string Name { get; set; } = string.Empty;
+    public string Description { get; set; } = string.Empty;
+    public ICollection<User> Users { get; set; } = new List<User>();
+    public ICollection<RoleScope> RoleScopes { get; set; } = new List<RoleScope>();
+}
+
