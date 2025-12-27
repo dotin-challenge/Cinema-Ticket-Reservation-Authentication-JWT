@@ -6,6 +6,8 @@
 
 > پیاده‌سازی احراز هویت و مجوزدهی مبتنی بر JWT برای یک سیستم رزرواسیون بلیط سینما. کاربران باید JWT شامل اطلاعات هویتی، نقش و scope دریافت کنند. رزرو بلیط برای تمام کاربران لاگین‌شده مجاز است، اما ایجاد اکران فقط برای مدیران امکان‌پذیر است. رعایت best practiceهای امنیتی الزامی است.
 
+PR??? ???? ????? ???? ? ????? ????? ???. ?? ???????? ??? ???? ?????? ???: [challenge-result.md](./challenge-result.md) | [challenge-result.fa.md](./challenge-result.fa.md)
+
 ---
 
 ## فهرست مطالب
@@ -260,3 +262,11 @@ solutions/C#/<username>/
 
 * گروه جامعه دات‌نت / Backend
 * یا ایجاد Issue در ریپازیتوری GitHub
+
+---
+
+## نتایج چالش
+
+- گزارش انگلیسی: [challenge-result.md](./challenge-result.md)
+- گزارش فارسی: [challenge-result.fa.md](./challenge-result.fa.md)
+- نتایج هر PR: در `solutions/C#/<username>/result.md` و `solutions/C#/<username>/result.fa.md`

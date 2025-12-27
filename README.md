@@ -6,6 +6,8 @@
 
 > Implement JWT-based authentication and authorization for a cinema ticket reservation system. Users must receive a JWT containing identity, role, and scopes. Reserving tickets is available to all authenticated users, while creating screenings is **Admin-only**. Apply security best practices.
 
+Challenge PRs have been reviewed and results are ready. See: [challenge-result.md](./challenge-result.md) | [challenge-result.fa.md](./challenge-result.fa.md)
+
 ---
 
 ## Table of Contents
@@ -22,6 +24,7 @@
   * [How to Run and Test](#how-to-run-and-test)
   * [How to Submit (PR)](#how-to-submit-pr)
   * [Evaluation Criteria](#evaluation-criteria)
+  * [Challenge Results](#challenge-results)
   * [Timeline](#timeline)
   * [Contact](#contact)
 
@@ -331,6 +334,14 @@ A submission is considered **acceptable** only if all of the following are met:
 * Passwords are never stored or logged in plaintext.
 * Token signing key is not hardcoded in source code.
 * Error responses do not leak sensitive authentication details.
+
+---
+
+## Challenge Results
+
+* English report: [challenge-result.md](./challenge-result.md)
+* Persian report: [challenge-result.fa.md](./challenge-result.fa.md)
+* Per-PR results: `solutions/C#/<username>/result.md` and `solutions/C#/<username>/result.fa.md`
 
 ---
 
